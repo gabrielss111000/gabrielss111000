@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi, I'm Gabriel Salas
 
-<!--
-**gabrielss111000/gabrielss111000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a student of Pure Mathematics (UCR) and Informatics Engineering (UNED).  
+📊 Aspiring Data Analyst with a passion for extracting insights from data.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills & Tools
+
+- **Data Tools**: Excel (Advanced), SQL, Tableau
+- **Programming**: Learning Python for Data Analysis (Pandas, NumPy, Matplotlib)
+- **Other Skills**: Strong analytical thinking, problem-solving, and logical reasoning
+
+---
+
+## 📈 Current Goals
+
+- Building personal data analysis projects
+- Improving Python and statistical skills
+- Preparing for remote data analyst roles
+
+---
+
+## 💡 Interests
+
+- Data visualization and storytelling
+- Business intelligence and KPIs
+- Education, science, and technology
+
+---
+
+## 📫 Let's connect!
+
+- [LinkedIn](https://www.linkedin.com/in/gabriel-salas-111000-gabriel111000)   
+- Email: gabriel.salas.111000@gmail.com
